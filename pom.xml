@@ -53,9 +53,16 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-crypto</artifactId>
+			<version>6.2.1</version>
+		</dependency>
+
 	</dependencies>
 
 	<build>
+		<finalName>ussd</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
